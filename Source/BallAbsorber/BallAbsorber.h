@@ -1,0 +1,11 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#pragma once
+
+#include "CoreMinimal.h"
+
+#define BALL_PHYSICS_FORCE_MULTIPLIER 10000.f
+#define BALL_PHYSICS_LINEAR_DAMPING 2.f
+#define BALL_PHYSICS_MASS_MULTIPLIER 0.1f
+#define BALL_TRANSFORM_SPHERE_RADIUS_MULTIPLIER 2.5f
+#define BALL_TRANSFORM_SPRITE_SCALE_MULTIPLIER 0.01f
